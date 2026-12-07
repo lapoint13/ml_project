@@ -1,6 +1,6 @@
 # Credit default risk: ML evaluation report
 
-Team: Jacopo Saporetti and Ale (full name to add)
+Team: Jacopo Saporetti and Alessandro Fioretti
 
 ## Business question
 A lender wants to know whether an applicant will have a serious payment delay (90+ days) in the next two years.
