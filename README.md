@@ -3,22 +3,25 @@
 Team: Jacopo Saporetti and Alessandro Fioretti
 
 ## Business question
-A lender wants to know whether an applicant will have a serious payment delay (90+ days) in the next two years.
+Which credit applicants should a lender approve, and which send to review, to minimise the cost of wrong decisions?
 
 ## Data
-Source: [Kaggle Give Me Some Credit](https://www.kaggle.com/c/GiveMeSomeCredit), file `cs-training.csv`.
-The notebook automatically downloads the OpenML copy (ID 45577, same 150,000 rows) into `data/`, which git ignores.
-Manual option: download the [OpenML parquet](https://openml.org/datasets/0004/45577/dataset_45577.pq) and save it as `data/give_me_some_credit.parquet`.
+[Kaggle Give Me Some Credit](https://www.kaggle.com/c/GiveMeSomeCredit). The notebook downloads its [OpenML copy](https://openml.org/datasets/0004/45577/dataset_45577.pq) to `data/give_me_some_credit.parquet` (or save it there manually).
 
-## Install and run
-With Python 3.12, create and activate a virtual environment, then install:
+## Install and run (Python 3.12)
 ```
 python -m venv .venv
-source .venv/bin/activate      # macOS/Linux
-.venv\Scripts\activate         # Windows
+.venv\Scripts\activate    # macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
+jupyter notebook evaluation_report.ipynb
 ```
-Open `evaluation_report.ipynb` and run all cells.
 
-## Commit history
-To be added at the end (git log --oneline).
+## Commit history (`git log --oneline -n 6`)
+```
+bd28a7a feat: add age fairness check, model card and summary
+427c704 feat: compare models on cost, McNemar and bootstrap
+b8697a5 feat: explain the final model with SHAP on the test set
+91c7f87 docs: clarify sections 1-5 and add calibration check
+0e1c2d9 build: add Jupyter Notebook to requirements
+a19de34 feat: compare class_weight and SMOTE by cost
+```
